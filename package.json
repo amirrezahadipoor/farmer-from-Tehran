@@ -25,10 +25,10 @@
   "dependencies": {
     "dotenv": "17.3.1",
     "drizzle-orm": "0.45.2",
-    "next": "16.3.6",
+    "next": "16.4.6",
     "pg": "8.20.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@capacitor/android": "^7.6.9",
@@ -40,12 +40,12 @@
     "@types/js-yaml": "^4.0.9",
     "@types/node": "26.6.2",
     "@types/pg": "8.18.0",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.1",
     "@types/react-dom": "19.3.0",
     "@vitest/coverage-v8": "5.0.2",
     "drizzle-kit": "0.31.11",
     "eslint": "9.39.4",
-    "eslint-config-next": "16.3.6",
+    "eslint-config-next": "16.4.6",
     "js-yaml": "^4.3.2",
     "postcss": "8.5.28",
     "tailwindcss": "4.3.3",
